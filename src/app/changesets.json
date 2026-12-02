@@ -1,5 +1,16 @@
 [
   {
+    "version": "7000.0.0a23",
+    "changeset": "44b2333ec962",
+    "versionNumber": 700000000023,
+    "minor": "7000.0",
+    "lifecycle": "a",
+    "lts": false,
+    "stream": "ALPHA",
+    "entitlements": [],
+    "xlts": false
+  },
+  {
     "version": "7000.0.0a22",
     "changeset": "dbac4d68c4de",
     "versionNumber": 700000000022,
