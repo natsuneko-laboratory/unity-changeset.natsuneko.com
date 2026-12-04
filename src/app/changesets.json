@@ -242,6 +242,17 @@
     "xlts": false
   },
   {
+    "version": "6000.6.12f1",
+    "changeset": "ab2f669eaf9f",
+    "versionNumber": 600006120501,
+    "minor": "6000.6",
+    "lifecycle": "f",
+    "lts": false,
+    "stream": "SUPPORTED",
+    "entitlements": [],
+    "xlts": false
+  },
+  {
     "version": "6000.6.11f1",
     "changeset": "34837772f4f8",
     "versionNumber": 600006110501,
@@ -645,6 +656,17 @@
     "lifecycle": "f",
     "lts": false,
     "stream": "SUPPORTED",
+    "entitlements": [],
+    "xlts": false
+  },
+  {
+    "version": "6000.3.30f1",
+    "changeset": "2fdaaa454674",
+    "versionNumber": 600003300501,
+    "minor": "6000.3",
+    "lifecycle": "f",
+    "lts": true,
+    "stream": "LTS",
     "entitlements": [],
     "xlts": false
   },
