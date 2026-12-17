@@ -22,6 +22,17 @@
     "xlts": false
   },
   {
+    "version": "6000.7.1f1",
+    "changeset": "d6f3d73be958",
+    "versionNumber": 600007010501,
+    "minor": "6000.7",
+    "lifecycle": "f",
+    "lts": true,
+    "stream": "LTS",
+    "entitlements": [],
+    "xlts": false
+  },
+  {
     "version": "6000.7.0f1",
     "changeset": "ea2b73bb28cf",
     "versionNumber": 600007000501,
