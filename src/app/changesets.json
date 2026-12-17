@@ -1,5 +1,16 @@
 [
   {
+    "version": "7000.0.0b2",
+    "changeset": "60b2a45256de",
+    "versionNumber": 700000000102,
+    "minor": "7000.0",
+    "lifecycle": "b",
+    "lts": false,
+    "stream": "BETA",
+    "entitlements": [],
+    "xlts": false
+  },
+  {
     "version": "7000.0.0b1",
     "changeset": "6a6fc7a3751b",
     "versionNumber": 700000000101,
@@ -436,6 +447,17 @@
     "lifecycle": "f",
     "lts": false,
     "stream": "SUPPORTED",
+    "entitlements": [],
+    "xlts": false
+  },
+  {
+    "version": "6000.3.31f1",
+    "changeset": "52445af23368",
+    "versionNumber": 600003310501,
+    "minor": "6000.3",
+    "lifecycle": "f",
+    "lts": true,
+    "stream": "LTS",
     "entitlements": [],
     "xlts": false
   },
